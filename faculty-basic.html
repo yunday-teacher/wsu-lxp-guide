@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기본 사용법 — 우송대학교 × 풀리 LXP</title>
+<meta name="description" content="풀리 LXP 교수자 사용법. 로그인 · 학생 계정 등록 · 강의 개설 · AI 강의계획서 · 주차별 학습자료 · 공개 · 학습 현황까지 순서대로.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">우</span>
+      우송대학교
+      <span class="brand-sub">× 풀리 LXP 매뉴얼</span>
+    </a>
+    <nav class="topnav">
+      <a href="index.html">전체</a>
+      <a href="faculty-basic.html" class="on">교수자 기본 사용법</a>
+    </nav>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="toc">
+    <div class="toc-h">목차</div>
+    <a href="#s1">1. 로그인하기</a>
+    <a href="#s2">2. 화면 구조 익히기</a>
+    <a href="#s3">3. 학생 계정 등록하기</a>
+    <a href="#s4">4. 강의 개설하기</a>
+    <a href="#s5">5. AI로 강의계획서 만들기</a>
+    <a href="#s6">6. 주차별 학습자료 플랜 확인</a>
+    <a href="#s7">7. 학습자료 생성 · 검토</a>
+    <a href="#s8">8. 유형학습 · 개념 CHECK 만들기</a>
+    <a href="#s9">9. 학생에게 공개하기</a>
+    <a href="#s10">10. 학습 현황 확인하기</a>
+    <a href="#s11">11. 자주 겪는 상황</a>
+    <a href="#s12">12. 체크리스트</a>
+  </aside>
+
+  <main>
+
+    <div class="page-head">
+      <span class="eyebrow">교수자용</span>
+      <h1>풀리 LXP 기본 사용법</h1>
+      <p class="lede">
+        풀리 LXP는 <b>강의계획서 한 개만 올리면 AI가 주차별 학습자료와 문제까지 만들어 주는 학습 플랫폼</b>입니다.
+        교수자가 하는 일은 크게 세 가지 — <b>학생 계정을 등록하고</b>, <b>강의를 개설하고</b>,
+        <b>AI가 만든 자료를 검토해 공개하는 것</b>입니다. 이 문서는 그 순서를 처음부터 끝까지 따라갑니다.
+      </p>
+      <div class="pagemeta">
+        <span><b>접속</b> <code>lxp.pulleycampus.com/auth/sign-in/wsu</code></span>
+        <span><b>필요 권한</b> 교수자 · 관리자</span>
+        <span><b>작성 기준</b> 2026-08-27</span>
+      </div>
+    </div>
+
+    <section class="flow">
+      <div class="flow-h">전체 흐름</div>
+      <div class="flow-row">
+        <div class="flow-step"><span class="n">1</span><div class="t">로그인</div><div class="d">교번/사번</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">2</span><div class="t">학생 등록</div><div class="d">계정 대량 생성</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">3</span><div class="t">강의 개설</div><div class="d">교수 · 학생 지정</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">4</span><div class="t">강의계획서</div><div class="d">AI 자료 생성</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">5</span><div class="t">학습자료</div><div class="d">주차별 자동 생성</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">6</span><div class="t">공개</div><div class="d">주차별 / 전체</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">7</span><div class="t">학습 현황</div><div class="d">완료 · PASS 추적</div></div>
+      </div>
+    </section>
+
+    <!-- ══════════ 1 ══════════ -->
+    <section class="doc" id="s1">
+      <div class="sec-h"><span class="sec-n">1</span><h2>로그인하기</h2></div>
+
+      <p>
+        풀리 LXP는 <b>교수자·관리자 화면과 학생 화면이 같은 주소 체계</b>를 씁니다.
+        교수자는 아래 주소로 접속합니다.
+      </p>
+
+      <div class="note info">
+        <span class="lbl">교수자 계정</span>
+        <div class="tw" style="margin:10px 0 0">
+          <table>
+            <tbody>
+              <tr><td style="width:130px"><b>접속 주소</b></td><td><a href="https://lxp.pulleycampus.com/auth/sign-in/wsu"><code>https://lxp.pulleycampus.com/auth/sign-in/<b>wsu</b></code></a></td></tr>
+              <tr><td><b>아이디</b></td><td><b>교번 / 사번</b></td></tr>
+              <tr><td><b>비밀번호</b></td><td><b>교번 / 사번과 동일</b> <span class="opt">— 최초 로그인 시에만 사용</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <figure>
+        <img src="images/faculty/01-login.png" alt="풀리 LXP 우송대학교 로그인 화면 — 교번/사번과 비밀번호 입력란">
+        <figcaption><b>로그인 화면.</b> 오른쪽 위 <span class="ui p">교수자/관리자</span> 배지가 보이면 제대로 들어온 것입니다. 카드 아래쪽에 <b>초기 비밀번호</b> 안내가 항상 떠 있습니다.</figcaption>
+      </figure>
+
+      <div class="note warn">
+        <span class="lbl">주소 끝의 <code>/wsu</code> 를 빠뜨리지 마세요</span>
+        <p>
+          <code>/wsu</code> 가 없으면 우송대학교 로그인 화면이 열리지 않습니다.
+          즐겨찾기에 <b>주소 전체</b>를 등록해 두는 것이 가장 편합니다.
+        </p>
+      </div>
+
+      <div class="note todo">
+        <span class="lbl">최초 로그인 뒤에는 비밀번호를 바꾸세요</span>
+        <p>
+          초기 비밀번호가 교번/사번과 같으므로, 처음 들어간 뒤에는 다른 비밀번호로 변경해 두는 것이 안전합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 2 ══════════ -->
+    <section class="doc" id="s2">
+      <div class="sec-h"><span class="sec-n">2</span><h2>화면 구조 익히기</h2></div>
+
+      <p>
+        로그인하면 왼쪽에 짙은 남색 세로 사이드바가 있는 화면이 열립니다.
+        메뉴는 <b>세 개뿐</b>이라 구조가 단순합니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/04-sidebar.png" alt="풀리 LXP 좌측 사이드바 — 계정 관리, 강의 관리, 내 강의실">
+        <figcaption><b>사이드바 3개 메뉴.</b> 맨 아래에는 본인 프로필과 <span class="ui g">로그아웃</span> 이 있습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">메뉴</th><th>하는 일</th></tr></thead>
+          <tbody>
+            <tr><td><b>계정 관리</b></td><td>교수자·관리자 계정과 <b>학생 계정</b>을 만들고 관리합니다. 강의를 개설하기 전에 먼저 들러야 하는 곳입니다.</td></tr>
+            <tr><td><b>강의 관리</b></td><td>학교 전체 강의를 관리자 시점에서 봅니다.</td></tr>
+            <tr><td><b>내 강의실</b></td><td><b>본인이 담당·참여하는 강의</b>가 모이는 곳. 강의 개설, 강의계획서 작성, 학습자료 생성, 학습 현황 확인이 모두 여기서 이뤄집니다.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">순서는 「계정 관리 → 내 강의실」</span>
+        <p>
+          강의를 개설할 때 <b>수강 학생을 목록에서 골라 넣는</b> 방식이라,
+          학생 계정이 먼저 만들어져 있어야 합니다. 그래서 <b>계정 관리를 먼저</b> 합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 3 ══════════ -->
+    <section class="doc" id="s3">
+      <div class="sec-h"><span class="sec-n">3</span><h2>학생 계정 등록하기</h2></div>
+
+      <h3>3-1. 학생 탭 열기</h3>
+      <p>
+        사이드바에서 <span class="path">계정 관리</span> 를 클릭하고, 위쪽 탭에서 <span class="ui g">학생</span> 을 선택합니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/02-account-list.png" alt="계정 관리 화면의 학생 탭 — 이름·학번·전화번호 목록과 계정 생성 버튼">
+        <figcaption><b>계정 관리 → 학생 탭.</b> 이미 등록된 학생이 이름·학번·전화번호와 함께 나열되고, 행마다 <span class="ui g">수정</span> <span class="ui g">삭제</span> 가 있습니다.</figcaption>
+      </figure>
+
+      <h3>3-2. 계정 대량 생성 열기</h3>
+      <p>
+        오른쪽 위 <span class="ui p">+ 계정 대량 생성</span> 을 클릭합니다.
+        한두 명만 추가할 때는 옆의 <span class="ui g">+ 계정 단건 생성</span> 을 쓰면 됩니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/03-bulk-create.png" alt="학생 계정 대량 생성 모달 — 이름·학번·전화번호를 입력하는 표">
+        <figcaption><b>학생 계정 대량 생성.</b> 맨 윗줄 <span class="ui g">참고</span> 행은 입력 예시(<code>홍길동 / 20240001 / 010-1234-5678</code>)이며 실제로 등록되지 않습니다.</figcaption>
+      </figure>
+
+      <h3>3-3. LMS 명단을 붙여넣기</h3>
+      <p>
+        <b>LMS 강의실에서 수강생 명단 엑셀 파일을 내려받아</b>, 필요한 열만 복사해 표에 붙여넣습니다.
+      </p>
+
+      <ol>
+        <li>LMS에서 수강생 명단 엑셀을 다운로드합니다.</li>
+        <li>엑셀에서 <b>이름</b> 열을 범위 선택해 <code>Ctrl</code>+<code>C</code>, 표의 <b>이름</b> 칸에 <code>Ctrl</code>+<code>V</code> 합니다.</li>
+        <li>같은 방식으로 <b>학번</b> 열을 복사해 <b>학번</b> 칸에 붙여넣습니다.</li>
+        <li>오른쪽 아래에 <b>N건</b> 으로 인식된 건수가 표시되면 <span class="ui p">계정 생성</span> 을 누릅니다.</li>
+      </ol>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">항목</th><th style="width:90px">필수 여부</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td><b>이름</b></td><td><span class="req">필수</span></td><td>학생 이름</td></tr>
+            <tr><td><b>학번</b></td><td><span class="req">필수</span></td><td>로그인 아이디이자 <b>초기 비밀번호</b>가 됩니다</td></tr>
+            <tr><td><b>전화번호</b></td><td><span class="opt">선택</span></td><td>비워 두면 목록에 <code>-</code> 로 표시됩니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">학생 초기 비밀번호는 「학번」입니다</span>
+        <p>
+          모달 위쪽 안내에 그대로 적혀 있습니다 — <b>초기 비밀번호는 {학번}으로 생성됩니다.</b>
+          학생에게 안내할 때 이 점을 꼭 알려 주세요.
+        </p>
+      </div>
+
+      <div class="note warn">
+        <span class="lbl">행이 모자라면 아래에서 늘리세요</span>
+        <p>
+          기본은 <b>30개 행</b>입니다. 수강생이 더 많으면 표 아래 <span class="ui g">+ 10개 행</span>
+          <span class="ui g">+ 50개 행</span> <span class="ui g">+ 100개 행</span> 으로 먼저 행을 늘린 뒤 붙여넣으세요.
+        </p>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">이미 등록된 학생은 다시 만들지 않아도 됩니다</span>
+        <p>
+          학생 계정은 <b>학교 전체에서 공용</b>입니다. 다른 교수님이 이미 등록한 학생이라면
+          <span class="path">계정 관리 → 학생</span> 목록에서 검색해 확인만 하고, 바로 4장으로 넘어가면 됩니다.
+          잘못 만든 계정은 <span class="ui g">삭제</span> 로 정리할 수 있습니다.
+        </p>
+      </div>
+
+      <p>
+        등록이 끝나면 사이드바에서 <span class="path">내 강의실</span> 을 클릭합니다.
+      </p>
+    </section>
+
+    <!-- ══════════ 4 ══════════ -->
+    <section class="doc" id="s4">
+      <div class="sec-h"><span class="sec-n">4</span><h2>강의 개설하기</h2></div>
+
+      <figure>
+        <img src="images/faculty/05-classroom-empty.png" alt="내 강의실 화면 — 아직 강의가 없는 상태">
+        <figcaption><b>내 강의실 (비어 있을 때).</b> 오른쪽 위 <span class="ui p">+ 강의 개설</span> 또는 화면 가운데 <span class="ui g">강의 개설</span> 중 아무거나 누르면 됩니다.</figcaption>
+      </figure>
+
+      <h3>4-1. 강의 기본 정보</h3>
+
+      <figure>
+        <img src="images/faculty/06-course-info.png" alt="신규 강의 개설 화면의 강의 기본 정보 입력란">
+        <figcaption><b>신규 강의 개설 → 강의 기본 정보.</b></figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:120px">항목</th><th style="width:90px">필수 여부</th><th>입력 내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>학년도</b></td><td><span class="req">필수</span></td><td>강의를 진행할 학년도를 선택</td></tr>
+            <tr><td><b>학기</b></td><td><span class="req">필수</span></td><td>강의가 진행되는 학기를 선택</td></tr>
+            <tr><td><b>강의명</b></td><td><span class="req">필수</span></td><td>개설할 강의명 (최대 50자)</td></tr>
+            <tr><td><b>강의코드</b></td><td><span class="opt">선택</span></td><td>자유롭게 입력 (최대 20자). LMS의 <b>교과목코드</b>를 그대로 넣어 두면 나중에 찾기 쉽습니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4-2. 담당 · 참여 교수</h3>
+      <p>
+        <b>담당 교수</b>는 자동으로 본인이 지정되며, 강의의 <b>총괄 권한</b>을 갖습니다.
+        <b>팀티칭</b>을 하는 경우 <b>참여 교수</b>에 함께 가르치는 교수님을 추가합니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/07-professors.png" alt="담당·참여 교수 지정 화면 — 전체 교수 목록에서 참여 교수를 골라 옮기는 화면">
+        <figcaption><b>담당/참여 교수.</b> 왼쪽 <b>전체 교수</b> 목록에서 <span class="ui g">+ 추가</span> 를 누르면 오른쪽 <b>선택한 참여 교수</b> 로 넘어갑니다. 이름·교번/사번·연락처로 검색할 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="note warn">
+        <span class="lbl">참여 교수는 강의를 삭제할 수 없습니다</span>
+        <p>
+          화면 설명 그대로 — 참여 교수는 <b>강의 운영은 가능하나, 강의 삭제 권한은 부여되지 않습니다.</b>
+          자료 생성·검토·공개는 참여 교수도 똑같이 할 수 있습니다.
+        </p>
+      </div>
+
+      <h3>4-3. 수강 학생</h3>
+      <p>
+        3장에서 등록한 학생 중 <b>이 강의를 듣는 학생</b>을 골라 넣습니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/08-students.png" alt="수강 학생 선택 화면 — 전체 학생에서 수강 학생을 골라 옮기는 화면">
+        <figcaption><b>수강 학생.</b> 교수 지정과 같은 방식입니다. 잘못 넣었으면 오른쪽에서 <span class="ui g">− 제거</span>. 다 골랐으면 오른쪽 아래 <span class="ui p">강의 개설 완료</span> 를 누릅니다.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/faculty/09-course-created.png" alt="강의가 개설되어 내 강의실에 카드로 표시된 화면">
+        <figcaption><b>개설 완료.</b> 「새로운 강의가 개설됐어요.」 안내와 함께 카드가 생깁니다. 카드에 <b>학년도·학기 · 강의명 · 강의코드 · 담당/참여 교수 · 수강 학생 수</b>가 요약됩니다. <b>카드를 클릭</b>해 강의 안으로 들어갑니다.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ══════════ 5 ══════════ -->
+    <section class="doc" id="s5">
+      <div class="sec-h"><span class="sec-n">5</span><h2>AI로 강의계획서 만들기</h2></div>
+
+      <p>
+        여기서부터가 풀리 LXP의 핵심입니다. <b>강의계획서 파일 하나를 올리면</b>
+        AI가 강의계획서를 정리하고, 그것을 바탕으로 주차별 학습자료까지 만들어 냅니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/10-course-detail.png" alt="강의 상세 화면 — 강의계획서가 아직 없는 상태와 AI 자료 생성 버튼">
+        <figcaption><b>강의 상세 화면.</b> 위쪽에 강의 요약, 그 아래 <span class="ui g">강의 운영</span> <span class="ui g">학습 현황</span> 두 탭이 있습니다. 아직 강의계획서가 없으므로 <span class="ui p">✦ AI 자료 생성</span> 을 클릭합니다. <b>주차별 학습자료</b>는 아직 잠겨 있습니다.</figcaption>
+      </figure>
+
+      <h3>5-1. 강의계획서 올리기</h3>
+      <p>
+        <b>지난 학기에 썼던 강의계획서</b>나 <b>간단히 적어 둔 계획서</b>면 충분합니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/11-file-upload.png" alt="파일 업로드 모달 — 강의계획서와 참고 파일을 올리는 화면">
+        <figcaption><b>파일 업로드.</b> <b>강의계획서(필수)</b>는 1개만 올릴 수 있고, <b>참고 파일(선택)</b>은 최대 10개까지 함께 올릴 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">항목</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>지원 형식</b></td><td><code>pdf</code> <code>hwpx</code> <code>docx</code> <code>pptx</code> <code>txt</code> <code>png</code> <code>jpg</code></td></tr>
+            <tr><td><b>용량 제한</b></td><td>개별 파일 최대 <b>50MB</b> · 1회 총합 <b>100MB</b> 이하</td></tr>
+            <tr><td><b>강의계획서</b></td><td><span class="req">필수</span> · <b>1개만</b></td></tr>
+            <tr><td><b>참고 파일</b></td><td><span class="opt">선택</span> · 최대 <b>10개</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note stop">
+        <span class="lbl">구버전 한글·워드 파일은 올라가지 않습니다</span>
+        <p>
+          <code>.hwp</code> <code>.doc</code> 는 지원하지 않습니다.
+          한글에서 <b>PDF</b> 또는 <b>.hwpx</b> 로 다시 저장해서 올려 주세요.
+        </p>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">참고 파일을 함께 올리면 결과가 좋아집니다</span>
+        <p>
+          강의에서 쓰는 <b>교재 목차, 지난 학기 강의노트, PPT</b> 등을 참고 파일로 함께 올리면
+          AI가 그 내용까지 반영해 학습자료를 만듭니다. 파일은 <b>생성 후에도 오른쪽 자료함에서 추가</b>할 수 있습니다.
+        </p>
+      </div>
+
+      <h3>5-2. AI가 강의계획서를 채우는 동안</h3>
+      <p>
+        <span class="ui g">업로드</span> 를 누르면 <b>STEP 1 · 강의정보/강의계획서</b> 화면으로 넘어가면서
+        AI가 항목을 하나씩 채웁니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/12-step1-progress.png" alt="STEP 1 강의계획서를 AI가 생성하는 중인 화면 — 진행률 16%">
+        <figcaption><b>생성 중.</b> 왼쪽 STEP 1 목록의 5개 항목(<b>기본정보/교수정보 · 강의유형/목표/개요 · 역량/평가도구 · 강의계획서 · 기타</b>)이 <span class="ui g">작성중</span> 에서 <span class="ui g">완료</span> 로 하나씩 바뀝니다.</figcaption>
+      </figure>
+
+      <h3>5-3. 채워진 내용 검토하기</h3>
+      <p>
+        완료되면 <b>항목을 하나씩 눌러 펼쳐서</b> 제대로 들어갔는지 확인합니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/13-step1-done.png" alt="AI가 완성한 강의계획서 화면 — 기본정보와 교수 신상정보 표">
+        <figcaption><b>완성된 강의계획서.</b> 항목 옆 <span class="ui p">AI 제안 2건</span> 배지는 AI가 추론해서 채운 칸이 몇 개인지 알려 줍니다. 표에서 <b>연한 파란색으로 칠해진 칸</b>이 바로 그 AI 제안입니다.</figcaption>
+      </figure>
+
+      <div class="note warn">
+        <span class="lbl">연파란색 칸은 반드시 확인하세요</span>
+        <p>
+          연파란색은 <b>강의계획서에 명시되어 있지 않아 AI가 추론한 값</b>입니다.
+          위 예시에서는 <b>년도·학기</b>가 AI 제안으로 채워졌습니다.
+          맞지 않으면 <b>칸을 클릭해 바로 고칠 수 있습니다.</b>
+          <code>입력</code> 이라고 흐리게 표시된 칸은 아직 비어 있는 칸이니 필요하면 직접 채워 넣으세요.
+        </p>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">화면 아래 채팅창으로 고칠 수도 있습니다</span>
+        <p>
+          「무엇을 도와드릴까요?」 입력창에 <b>고치고 싶은 내용을 말로 적으면</b> AI가 반영해 줍니다.
+          <code>@</code> 를 입력하면 참고할 파일을 골라 넣을 수 있습니다.
+          오른쪽 위 <span class="ui g">비교하기</span> 로 원본과 대조하고, <span class="ui g">미리보기</span> 로 최종 모습을 볼 수 있습니다.
+        </p>
+      </div>
+
+      <h3>5-4. 강의계획서 확정</h3>
+      <p>
+        더 고칠 게 없으면 오른쪽 위 <span class="ui p">강의계획서 확정</span> 을 누릅니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/14-confirm-btn.png" alt="강의계획서 확정 버튼 확대">
+        <figcaption><b>오른쪽 위 세 버튼.</b> <span class="ui g">비교하기</span> <span class="ui g">미리보기</span> <span class="ui p">강의계획서 확정</span> 순입니다. 그 오른쪽 폴더 아이콘이 <b>자료함</b>이며, 숫자는 올린 파일 개수입니다.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ══════════ 6 ══════════ -->
+    <section class="doc" id="s6">
+      <div class="sec-h"><span class="sec-n">6</span><h2>주차별 학습자료 플랜 확인</h2></div>
+
+      <p>
+        강의계획서를 확정하면 <b>자동으로 STEP 2 화면으로 넘어가면서</b>
+        AI가 주차별 학습자료 플랜을 구성하기 시작합니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/15-step2-progress.png" alt="AI가 주차별 학습자료 플랜을 구성하는 중인 화면">
+        <figcaption><b>플랜 구성 중.</b> 「<b>페이지를 벗어나도 작업은 계속 진행돼요.</b>」 — 창을 닫아도 괜찮습니다. 나중에 다시 들어와서 확인하면 됩니다.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/faculty/16-plan-done.png" alt="완성된 주차별 학습자료 생성 플랜 — 1주차와 2주차 내용">
+        <figcaption><b>완성된 플랜.</b> 주차마다 <b>기간 · 주제 · 세부 내용</b>이 잡히고, 맨 아래에 <b>왜 이렇게 구성했는지</b> AI의 설명이 붙습니다.</figcaption>
+      </figure>
+
+      <p>
+        <b>주차별로 들어가야 할 내용이 제대로 잡혔는지</b> 확인합니다. 고칠 부분이 있다면 두 가지 방법이 있습니다.
+      </p>
+
+      <div class="opts">
+        <div class="opt-card hl">
+          <div class="k">일부만 수정</div>
+          <h4>채팅으로 고치기</h4>
+          <p>화면 아래 입력창에 바꾸고 싶은 내용을 적습니다. 예: <code>3주차에 베이즈 정리 예제를 더 넣어 줘</code></p>
+        </div>
+        <div class="opt-card">
+          <div class="k">처음부터 다시</div>
+          <h4>플랜 새로 만들기</h4>
+          <p>입력창 아래 <span class="ui g">플랜 새로 만들기</span> 를 누르면 플랜 전체를 다시 짭니다. 이전 플랜은 <span class="ui g">플랜 히스토리</span> 에 남습니다.</p>
+        </div>
+      </div>
+
+      <p>
+        더 고칠 게 없으면 오른쪽 위 <span class="ui p">이 플랜으로 학습자료 생성하기</span> 를 누릅니다.
+      </p>
+    </section>
+
+    <!-- ══════════ 7 ══════════ -->
+    <section class="doc" id="s7">
+      <div class="sec-h"><span class="sec-n">7</span><h2>학습자료 생성 · 검토</h2></div>
+
+      <figure>
+        <img src="images/faculty/17-material-progress.png" alt="주차별 학습자료를 생성하는 중인 화면 — 진행률 11%">
+        <figcaption><b>학습자료 생성 중.</b> 1주차부터 순서대로 만들어집니다. 이 화면도 벗어나도 됩니다.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/faculty/18-material-done.png" alt="주차별 학습자료가 모두 생성된 목록 화면">
+        <figcaption><b>생성 완료.</b> 주차마다 학습자료 카드가 생겼습니다. 카드에 <span class="ui g">미공개</span> 배지와 <b>유형문제 —</b>, <b>개념체크 —</b> 표시가 있는데, <code>—</code> 는 <b>아직 만들지 않았다</b>는 뜻입니다. 옆의 <span class="ui g">+ 학습자료 추가</span> 로 한 주차에 자료를 더 넣을 수도 있습니다.</figcaption>
+      </figure>
+
+      <p>
+        <b>학습자료 카드를 클릭</b>하면 내용을 검토·수정할 수 있는 편집 화면이 열립니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/19-concept-edit.png" alt="개념학습 제작 화면 — 왼쪽 본문 편집기와 오른쪽 예제 문제">
+        <figcaption><b>STEP 1 · 개념학습 제작.</b> 왼쪽은 <b>개념 본문</b>, 오른쪽은 <b>예제</b>입니다. 수식은 자동으로 조판되어 들어갑니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:180px">화면 요소</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td><b>상단 스텝바</b></td><td><b>1 개념학습 제작 → 2 유형학습 제작(선택) → 3 개념 CHECK 제작(선택)</b> 3단계. 2·3단계는 <b>선택</b>입니다.</td></tr>
+            <tr><td><b>본문 편집기</b></td><td>제목·굵게·기울임·밑줄·형광펜·목록·이미지·수식(<code>√</code>) 을 직접 편집할 수 있습니다.</td></tr>
+            <tr><td><span class="ui g">내 파일 그대로 사용</span></td><td>AI가 만든 본문 대신 <b>올린 파일을 그대로</b> 학습자료로 씁니다.</td></tr>
+            <tr><td><b>예제</b></td><td><span class="ui g">객관식</span> / <span class="ui g">주관식</span> 전환, 선택지 추가·삭제, 해설 편집. <b>번호를 클릭하면 정답으로 지정</b>됩니다. <code>1 / 2</code> 는 예제 2개 중 첫 번째라는 뜻이고, <span class="ui g">목록 관리</span> 로 순서를 바꿀 수 있습니다.</td></tr>
+            <tr><td><b>아래 채팅창</b></td><td>말로 지시해 내용을 고칠 수 있습니다. <code>@</code> 로 참고 파일 지정.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">여기서 끝내도 됩니다</span>
+        <p>
+          <b>개념학습만으로 충분하다면</b> 오른쪽 위 <span class="ui p">학습자료 공개</span> 를 눌러 바로 공개하면 됩니다.
+          문제까지 풀게 하고 싶다면 오른쪽 아래 <span class="ui g">다음 단계</span> 로 넘어갑니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 8 ══════════ -->
+    <section class="doc" id="s8">
+      <div class="sec-h"><span class="sec-n">8</span><h2>유형학습 · 개념 CHECK 만들기</h2></div>
+
+      <figure>
+        <img src="images/faculty/20-type-intro.png" alt="유형학습 제작 안내 화면 — 직접 만들기와 AI 유형학습 만들기 선택">
+        <figcaption><b>STEP 2 · 유형학습 제작.</b> 두 단계가 어떤 것인지 먼저 설명해 줍니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">단계</th><th>성격</th></tr></thead>
+          <tbody>
+            <tr><td><b>STEP 2</b><br><span class="opt">유형학습</span></td><td>문제 유형별로 <b>개념을 적용해 보는 연습 문제</b></td></tr>
+            <tr><td><b>STEP 3</b><br><span class="opt">개념 CHECK</span></td><td>단원 개념을 얼마나 이해했는지 확인. <b>Lv1~3 각각 1문제씩 순서대로 풀고 맞힌 수만큼 별점</b>을 받습니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>8-1. AI로 한 번에 만들기</h3>
+      <p>
+        <span class="ui p">✦ AI 유형학습 만들기</span> 를 누릅니다. (직접 출제하려면 <span class="ui g">✎ 직접 만들기</span>)
+      </p>
+
+      <figure>
+        <img src="images/faculty/21-ai-type-modal.png" alt="AI 유형학습 생성 모달 — AI 추천 생성 탭과 개념 CHECK 함께 만들기 체크박스">
+        <figcaption><b>AI 유형학습 생성.</b> <span class="ui g">AI 추천 생성</span> 은 AI가 문항 수까지 정해 주고, <span class="ui g">커스텀 생성</span> 은 직접 조건을 지정하는 방식입니다.</figcaption>
+      </figure>
+
+      <div class="note info">
+        <span class="lbl">개념 CHECK도 같이 만들려면 체크박스를 켜세요</span>
+        <p>
+          모달 아래쪽 <b>[STEP3] 개념 CHECK도 함께 만들까요?</b> 왼쪽 <b>체크박스를 켜면</b>
+          유형학습과 개념 CHECK를 <b>한 번에</b> 만들어 줍니다. 켜지 않으면 유형학습만 생성됩니다.
+          개념 CHECK는 <b>난이도별로 최소 2문제 이상씩</b> 만들어집니다.
+        </p>
+      </div>
+
+      <p>
+        설정을 마쳤으면 아래 <span class="ui p">AI 추천 생성</span> 을 누릅니다.
+      </p>
+
+      <h3>8-2. 유형학습 문제 검토하기</h3>
+
+      <figure>
+        <img src="images/faculty/22-type-result.png" alt="생성된 유형학습 문제 목록과 문제 편집 화면">
+        <figcaption><b>유형학습 문제 완성.</b> 왼쪽 <b>문제 목록</b>에서 문제를 골라 오른쪽에서 편집합니다. 목록의 <span class="ui g">⠿</span> 를 끌어 순서를 바꿀 수 있습니다.</figcaption>
+      </figure>
+
+      <p>
+        문제 · 정답 · 해설이 <b>제대로 들어갔는지 하나씩 확인하고 고칩니다.</b>
+        모자라면 <span class="ui g">+ 문제 추가</span> 로 직접 넣거나 <span class="ui p">✦ AI 문제 추가 생성</span> 으로 더 뽑을 수 있고,
+        필요 없는 문제는 오른쪽 위 <span class="ui g">🗑 문제 삭제</span> 로 지웁니다.
+        검토가 끝나면 오른쪽 아래 <span class="ui g">다음 단계</span> 를 누릅니다.
+      </p>
+
+      <h3>8-3. 개념 CHECK 문제 검토하기</h3>
+
+      <figure>
+        <img src="images/faculty/23-check-edit.png" alt="개념 CHECK 제작 화면 — 난이도별 문항 수 안내와 문제 목록">
+        <figcaption><b>STEP 3 · 개념 CHECK 제작.</b> 유형학습과 편집 방식은 같지만, <b>문제마다 난이도가 붙습니다.</b></figcaption>
+      </figure>
+
+      <div class="note warn">
+        <span class="lbl">난이도별 최소 2문제를 채워야 공개할 수 있습니다</span>
+        <p>
+          왼쪽 위 <b>개념 CHECK 공개 조건 안내</b>에 그대로 적혀 있습니다 —
+          <b>학습자료를 공개하려면 난이도별로 최소 2문제씩이 필요해요.</b>
+          바로 아래 <span class="ui g">하 3개</span> <span class="ui g">중하 4개</span> <span class="ui g">중 4개</span> 처럼
+          <b>현재 몇 문제씩 있는지</b>가 실시간으로 표시되니, 이 숫자가 모두 2 이상인지 확인하세요.
+          모자라면 <span class="ui g">난이도 선택</span> 에서 <b>Lv1(하) · Lv2(중하) · Lv3(중)</b> 을 골라 문제를 추가하면 됩니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 9 ══════════ -->
+    <section class="doc" id="s9">
+      <div class="sec-h"><span class="sec-n">9</span><h2>학생에게 공개하기</h2></div>
+
+      <p>
+        <b>만들어 둔 자료는 공개하기 전까지 학생에게 보이지 않습니다.</b>
+        검토가 끝났다면 아래 두 가지 중 하나로 공개합니다.
+      </p>
+
+      <div class="opts">
+        <div class="opt-card hl">
+          <div class="k">주차 하나만</div>
+          <h4>학습자료 공개</h4>
+          <p>학습자료 편집 화면 <b>오른쪽 위</b> <span class="ui p">학습자료 공개</span>. 지금 보고 있는 <b>그 자료만</b> 공개됩니다.</p>
+        </div>
+        <div class="opt-card">
+          <div class="k">모든 주차 한꺼번에</div>
+          <h4>전체 공개</h4>
+          <p>주차별 학습자료 <b>목록 화면 오른쪽 위</b> <span class="ui p">전체 공개</span>. <b>모든 주차가 한꺼번에</b> 학생에게 열립니다.</p>
+        </div>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">아직 공개하고 싶지 않다면 그냥 나가면 됩니다</span>
+        <p>
+          편집 화면 <b>왼쪽 위 <code>&lt;</code> 버튼</b>을 누르면 공개하지 않은 채로 빠져나옵니다.
+          작업한 내용은 그대로 저장되어 있으니, 나중에 다시 들어와 이어서 검토하면 됩니다.
+        </p>
+      </div>
+
+      <figure>
+        <img src="images/faculty/24-material-complete.png" alt="유형문제와 개념체크가 모두 만들어진 주차별 학습자료 목록">
+        <figcaption><b>제작이 끝난 상태.</b> 1주차 카드의 <b>유형문제 ✓ 개념체크 ✓</b> 처럼 체크 표시가 붙으면 그 자료는 세 단계가 다 갖춰진 것입니다. 아직 <span class="ui g">미공개</span> 이므로, 오른쪽 위 <span class="ui p">전체 공개</span> 로 한 번에 열 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="note ok">
+        <span class="lbl">주차별로 나눠서 여는 방법</span>
+        <p>
+          학기 진도에 맞춰 <b>그 주에 배울 자료만</b> 열고 싶다면, <span class="ui p">전체 공개</span> 대신
+          각 주차 자료에 들어가 <span class="ui p">학습자료 공개</span> 를 하나씩 누르면 됩니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 10 ══════════ -->
+    <section class="doc" id="s10">
+      <div class="sec-h"><span class="sec-n">10</span><h2>학습 현황 확인하기</h2></div>
+
+      <p>
+        강의실에 들어가 <span class="ui g">학습 현황</span> 탭을 누르면
+        <b>주차별·학생별로 학생들이 어떻게 공부하고 있는지</b> 추적할 수 있습니다.
+      </p>
+
+      <figure>
+        <img src="images/faculty/25-progress-legend.png" alt="학습 현황 탭의 완료와 PASS 의미 안내 화면">
+        <figcaption><b>학습 현황 탭.</b> 처음 들어가면 <b>완료</b>와 <b>PASS</b>가 무엇인지 안내가 뜹니다. <code>✕</code> 로 닫을 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:110px">지표</th><th style="width:44%">뜻</th><th>조건</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>완료</b></td>
+              <td>학습자료의 <b>모든 단계를 마쳤다</b></td>
+              <td>개념학습 열람 → 유형학습 문제 풀이 → <b>개념 CHECK 제출</b></td>
+            </tr>
+            <tr>
+              <td><b>PASS</b></td>
+              <td>개념 CHECK(STEP 3)에서 <b>별 3개를 받았다</b></td>
+              <td>개념학습 열람 → 유형학습 문제 풀이 → <b>개념 CHECK 통과</b></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">완료와 PASS의 차이</span>
+        <p>
+          <b>완료는 「냈다」, PASS는 「맞혔다」</b>입니다.
+          개념 CHECK를 제출하기만 하면 완료지만, Lv1~3을 모두 맞혀 별 3개를 받아야 PASS입니다.
+          두 숫자의 차이가 크면 <b>학생들이 어려워하는 주차</b>라는 신호입니다.
+        </p>
+      </div>
+
+      <figure>
+        <img src="images/faculty/26-progress.png" alt="학습 현황 표 — 학습자료별 완료, PASS, 응시 인원, 평균 별점">
+        <figcaption><b>학습 현황 표.</b> 왼쪽 위 <span class="ui g">학습자료별</span> / <span class="ui g">학생별</span> 토글로 보는 방식을 바꿉니다. 오른쪽 위 필터로 <b>개념학습·유형학습·개념 CHECK</b> 중 무엇을 포함할지 고를 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">열</th><th>읽는 법</th></tr></thead>
+          <tbody>
+            <tr><td><b>학습자료</b></td><td>주차 · 주제 · 자료명. 옆의 <span class="ui g">개념학습</span> <span class="ui g">유형학습</span> <span class="ui g">개념 CHECK</span> 배지는 <b>그 자료에 어떤 단계가 들어 있는지</b>를 보여 줍니다</td></tr>
+            <tr><td><b>완료</b></td><td><code>0 / 3명</code> — 수강생 3명 중 완료한 인원</td></tr>
+            <tr><td><b>PASS</b></td><td>개념 CHECK를 통과한 인원. 개념 CHECK가 없는 자료는 <code>해당 없음</code></td></tr>
+            <tr><td><b>응시 인원</b></td><td>개념 CHECK에 응시한 인원</td></tr>
+            <tr><td><b>평균 별점</b></td><td>개념 CHECK 평균 별점. 아무도 응시하지 않았으면 <code>미응시</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">학생별로 보기</span>
+        <p>
+          <span class="ui g">학생별</span> 토글로 바꾸면 <b>학생 한 명이 어느 주차까지 따라오고 있는지</b>를 볼 수 있습니다.
+          진도가 처진 학생을 찾아 개별 안내할 때 씁니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 11 ══════════ -->
+    <section class="doc" id="s11">
+      <div class="sec-h"><span class="sec-n">11</span><h2>자주 겪는 상황</h2></div>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:36%">상황</th><th>해결</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>로그인이 안 됩니다</b></td>
+              <td>주소 끝 <code>/wsu</code> 가 붙어 있는지 먼저 확인하세요. 아이디와 비밀번호가 <b>둘 다 교번/사번</b>인지도 확인합니다. 그래도 안 되면 관리자에게 계정 등록 여부를 문의하세요.</td>
+            </tr>
+            <tr>
+              <td><b>강의 개설 때 학생이 목록에 없습니다</b></td>
+              <td>그 학생 계정이 아직 만들어지지 않은 것입니다. <span class="path">계정 관리 → 학생</span> 에서 먼저 등록하세요(3장).</td>
+            </tr>
+            <tr>
+              <td><b>강의계획서 파일이 안 올라갑니다</b></td>
+              <td><code>.hwp</code> <code>.doc</code> 구버전은 지원하지 않습니다. <b>PDF</b> 나 <b>.hwpx</b> 로 변환하세요. 파일 하나가 50MB를 넘어도 올라가지 않습니다.</td>
+            </tr>
+            <tr>
+              <td><b>생성이 오래 걸립니다</b></td>
+              <td>화면에 「페이지를 벗어나도 작업은 계속 진행돼요」라고 안내됩니다. <b>창을 닫아도 됩니다.</b> 나중에 <span class="path">내 강의실</span> 에서 그 강의로 다시 들어가면 결과를 볼 수 있습니다.</td>
+            </tr>
+            <tr>
+              <td><b>AI가 채운 학년도·학기가 틀렸습니다</b></td>
+              <td>연파란색 칸은 AI 제안입니다. <b>칸을 클릭해 바로 수정</b>하세요(5-3).</td>
+            </tr>
+            <tr>
+              <td><b>플랜의 주차 구성이 마음에 안 듭니다</b></td>
+              <td>일부만 고칠 때는 아래 채팅창에 요청하고, 통째로 다시 짜려면 <span class="ui g">플랜 새로 만들기</span> 를 누르세요. 이전 플랜은 <span class="ui g">플랜 히스토리</span> 에 남습니다.</td>
+            </tr>
+            <tr>
+              <td><b>학습자료를 공개할 수 없습니다</b></td>
+              <td>개념 CHECK를 만들었다면 <b>난이도별 최소 2문제</b> 조건을 채웠는지 확인하세요. 왼쪽 위 안내에 <span class="ui g">하 N개</span> <span class="ui g">중하 N개</span> <span class="ui g">중 N개</span> 로 현재 개수가 표시됩니다(8-3).</td>
+            </tr>
+            <tr>
+              <td><b>학생이 자료가 안 보인다고 합니다</b></td>
+              <td>그 주차가 <span class="ui g">미공개</span> 상태일 가능성이 큽니다. 주차별 학습자료 목록에서 배지를 확인하고 공개하세요(9장).</td>
+            </tr>
+            <tr>
+              <td><b>팀티칭 교수님이 강의를 못 찾습니다</b></td>
+              <td>강의 개설 때 <b>참여 교수</b>로 추가되어야 그분의 <span class="path">내 강의실</span> 에 나타납니다(4-2).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <!-- ══════════ 12 ══════════ -->
+    <section class="doc" id="s12">
+      <div class="sec-h"><span class="sec-n">12</span><h2>체크리스트</h2></div>
+
+      <p>학기 시작 전에 아래 순서대로 짚어 보세요.</p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:56px">순서</th><th style="width:34%">할 일</th><th>확인 포인트</th></tr></thead>
+          <tbody>
+            <tr><td><b>1</b></td><td>로그인</td><td>주소 끝 <code>/wsu</code> · 최초 로그인 후 비밀번호 변경</td></tr>
+            <tr><td><b>2</b></td><td>학생 계정 등록</td><td>LMS 명단 다운로드 → 이름·학번 붙여넣기 → 인원수와 <b>N건</b> 이 맞는지</td></tr>
+            <tr><td><b>3</b></td><td>강의 개설</td><td>학년도·학기·강의명 · <b>팀티칭이면 참여 교수 추가</b> · 수강 학생 인원</td></tr>
+            <tr><td><b>4</b></td><td>강의계획서 업로드</td><td>PDF 또는 .hwpx · 참고 파일도 함께 올리면 결과가 좋아짐</td></tr>
+            <tr><td><b>5</b></td><td>강의계획서 검토</td><td><b>연파란색 AI 제안 칸</b>을 전부 확인 → <span class="ui p">강의계획서 확정</span></td></tr>
+            <tr><td><b>6</b></td><td>주차 플랜 검토</td><td>주차별 주제·기간 → <span class="ui p">이 플랜으로 학습자료 생성하기</span></td></tr>
+            <tr><td><b>7</b></td><td>학습자료 검토</td><td>개념 본문 · 예제 정답과 해설</td></tr>
+            <tr><td><b>8</b></td><td>문제 만들기</td><td>AI 유형학습 생성 시 <b>[STEP3] 개념 CHECK 체크박스</b> 켜기 · 난이도별 2문제 이상</td></tr>
+            <tr><td><b>9</b></td><td>공개</td><td>주차별 <span class="ui p">학습자료 공개</span> 또는 <span class="ui p">전체 공개</span> · <span class="ui g">미공개</span> 배지가 사라졌는지</td></tr>
+            <tr><td><b>10</b></td><td>학습 현황 확인</td><td>완료 · PASS · 평균 별점 · 진도가 처진 학생</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  우송대학교 × 풀리 LXP · 교수자용 사용 매뉴얼
+</footer>
+
+<!--
+═══════════════════════════════════════════════════════════════
+확인이 필요한 항목
+═══════════════════════════════════════════════════════════════
+
+※ 문의처는 사용자 요청으로 넣지 않았습니다. 나중에 필요해지면 11장 표 아래에
+  .note.todo 블록으로 추가하면 됩니다.
+
+1. 강의 관리 메뉴 (2장)
+   - 사이드바 3개 메뉴 중 「강의 관리」 화면 스크린샷이 없어 한 줄 설명만
+     넣었습니다. 관리자 권한에서만 의미가 있는지, 교수자도 쓰는지 확인 필요.
+
+2. 계정 대량 생성 이력 (3장)
+   - 계정 관리 화면 오른쪽에 「계정 대량 생성 이력」 링크가 있으나 동작 화면이
+     없어 본문에 넣지 않았습니다.
+
+3. 강의 카드 ⋯ 메뉴 (4-3)
+   - 개설된 강의 카드 오른쪽 위 ⋯ 버튼의 항목(수정·삭제 등)을 확인하지 못해
+     설명하지 않았습니다.
+
+4. 커스텀 생성 (8-1)
+   - AI 유형학습 생성 모달의 「커스텀 생성」 탭 화면이 없어 한 줄로만 언급했습니다.
+
+5. 「내 파일 그대로 사용」 (7장)
+   - 버튼 이름으로 동작을 추정해 적었습니다. 실제 동작 확인 필요.
+
+6. 학생 화면
+   - 학생이 실제로 보는 화면(로그인 주소·학습 진행 방식)은 이 문서 범위 밖입니다.
+     학생용 매뉴얼을 따로 만들 때 다룹니다.
+
+═══════════════════════════════════════════════════════════════
+개인정보 마스킹
+═══════════════════════════════════════════════════════════════
+GitHub Pages 공개 배포용이라 아래 두 장의 실명을 예시 값으로 치환했습니다.
+가린 것이 아니라 같은 폰트·색·좌표로 다시 그려 넣었습니다.
+
+  images/faculty/07-professors.png   전체 교수 실명 6명 → 교수 A ~ 교수 F
+  images/faculty/13-step1-done.png   담당 교수 실명 1명 → 교수 A
+
+학생1·학생2·학생3 과 학번 111111·22222·33333 은 테스트 계정이라 두었습니다.
+실제 학생 계정 화면으로 교체하면 마스킹이 필요합니다.
+원본 스크린샷은 C:\Users\양윤서\Pictures\Screenshots\ 에 있습니다.
+-->
+
+</body>
+</html>
