@@ -41,7 +41,8 @@ python -m http.server 5200 --directory 우송대_풀리LXP_매뉴얼
 
 ## PDF 만들기
 
-`..\우송대_풀리LXP_매뉴얼_PDF\우송대 풀리 LXP 기본 사용법 (교수자).pdf` — A4 28쪽.
+`..\우송대_풀리LXP_매뉴얼_PDF\우송대 풀리 LXP 기본 사용법 (교수자).pdf` — A4 29쪽.
+1쪽은 배너 + 제목 + 전체 흐름도, 2쪽부터 본문입니다.
 `style.css` 의 `@media print` 규칙이 적용되어 상단바·목차·푸터가 빠지고 **장마다 새 페이지**에서
 시작합니다. 표가 페이지를 넘어가면 머리글이 반복됩니다.
 
@@ -145,16 +146,18 @@ Move-Item $tmp "..\우송대_풀리LXP_매뉴얼_PDF\우송대 풀리 LXP 기본
 사용자 요청으로 **문의처를 넣지 않았습니다.** 풀리 고객센터도 빼두었습니다.
 나중에 필요해지면 11장 표 아래에 `.note.todo` 블록으로 추가하면 됩니다.
 
-### 2. 배너
+### 2. 배너 — 완료
 
-`images/hero/` 가 비어 있습니다. 배너를 만들면 `<div class="layout">` 위에 아래를 넣고
-`layout` → `layout has-hero` 로 바꿉니다.
+`images/hero/faculty-basic.png` (2400×1376, 157KB). 사용자가 준 원본
+`Downloads\우송대학교_풀리 LXP 활용 메뉴얼.png` (4620×2649) 를 2400px 폭으로 줄인 것입니다.
+`index.html` 과 `faculty-basic.html` **양쪽 상단**에 들어가 있습니다.
 
-```html
-<div class="hero">
-  <img src="images/hero/faculty-basic.png" alt="...">
-</div>
-```
+우송대 브랜드는 **녹색**입니다. 로그인 화면 배경 사진의 파란 오버레이(`#31649E`)는
+학교 브랜드색이 아니니 혼동하지 마세요.
+
+배너를 교체할 때는 같은 경로에 덮어쓰면 두 페이지에 함께 반영됩니다.
+컨테이너에 `has-hero` 클래스가 붙어 있어야 상단 여백이 맞습니다
+(`layout has-hero` / `hub has-hero`).
 
 ### 3. 추정으로 쓴 항목
 
