@@ -39,6 +39,39 @@ python -m http.server 5200 --directory 우송대_풀리LXP_매뉴얼
 
 `gh auth login` 이 되어 있어야 합니다.
 
+## PDF 만들기
+
+`..\우송대_풀리LXP_매뉴얼_PDF\우송대 풀리 LXP 기본 사용법 (교수자).pdf` — A4 28쪽.
+`style.css` 의 `@media print` 규칙이 적용되어 상단바·목차·푸터가 빠지고 **장마다 새 페이지**에서
+시작합니다. 표가 페이지를 넘어가면 머리글이 반복됩니다.
+
+만드는 방법 — 로컬 서버(5200)를 띄운 상태에서 PowerShell:
+
+```powershell
+$chrome = "C:\Program Files\Google\Chrome\Application\chrome.exe"
+$tmp = "$env:TEMP\out.pdf"
+$a = @("--headless=old","--disable-gpu","--no-sandbox","--no-pdf-header-footer",
+       "--user-data-dir=$env:TEMP\cp","--virtual-time-budget=30000",
+       "--print-to-pdf=$tmp","http://localhost:5200/faculty-basic.html")
+Start-Process -FilePath $chrome -ArgumentList $a -Wait -NoNewWindow
+Move-Item $tmp "..\우송대_풀리LXP_매뉴얼_PDF\우송대 풀리 LXP 기본 사용법 (교수자).pdf" -Force
+```
+
+**주의 3가지**
+
+1. `Start-Process -Wait` 를 써야 합니다. `& $chrome` 로 호출하면 GUI 앱이라 즉시 반환되고
+   파일이 아직 없는 상태로 넘어갑니다.
+2. `--print-to-pdf` 경로에 **공백이 있으면 안 됩니다.** PowerShell 5.1 이 인수를 쪼개서
+   `Multiple targets are not supported in headless mode` 로 실패합니다.
+   공백 없는 임시 경로로 뽑은 뒤 `Move-Item` 하세요.
+3. `--user-data-dir` 을 재사용하면 **CSS가 캐시됩니다.** 인쇄 CSS를 고친 뒤에는 그 폴더를
+   지우거나 HTML의 `style.css?v=N` 을 올리세요.
+
+> `@media print` 의 `section.doc:first-of-type` 은 `section.flow` 를 가리켜 매칭되지 않습니다.
+> 그래서 `section.flow + section.doc` 를 함께 넣어 1장이 1페이지에 이어 붙도록 고쳤습니다.
+> **서울여대 매뉴얼(`풀리캠퍼스_매뉴얼\assets\style.css`)에는 이 버그가 그대로 남아 있습니다.**
+> 그쪽 PDF도 1페이지가 흐름도까지만 나오고 비어 있을 것입니다.
+
 ## 로그인 정보
 
 교수자 · 관리자

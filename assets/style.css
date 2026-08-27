@@ -428,7 +428,10 @@ footer {
   }
   section.doc { margin-top: 0; break-before: page; }
   section.doc::before { display: none; }
-  section.doc:first-of-type { break-before: auto; }
+  /* 첫 장은 1페이지에 이어 붙인다.
+     :first-of-type 은 section.flow 를 가리켜 매칭되지 않으므로 인접 선택자로 잡는다. */
+  section.doc:first-of-type,
+  section.flow + section.doc { break-before: auto; }
 
   /* 잘리면 안 되는 덩어리 */
   figure, .tw, .note, .opt-card, ul.check li, .flow { break-inside: avoid; }
