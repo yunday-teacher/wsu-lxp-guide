@@ -9,19 +9,21 @@ echo ============================================================
 echo.
 
 echo [저장소]
-gh repo view yunday-teacher/wsu-lxp-guide --json name,visibility,url -q ".name + \"  (\" + .visibility + \")  \" + .url"
+gh repo view yunday-teacher/wsu-lxp-guide --json name,visibility,url
 echo.
 
 echo [Pages 상태]
-gh api repos/yunday-teacher/wsu-lxp-guide/pages -q ".status + \"   \" + .html_url"
+gh api repos/yunday-teacher/wsu-lxp-guide/pages -q .status
+gh api repos/yunday-teacher/wsu-lxp-guide/pages -q .html_url
 echo.
 
 echo [최근 배포 이력]
-gh api repos/yunday-teacher/wsu-lxp-guide/pages/builds -q ".[0:3][] | .status + \"  \" + .created_at"
+gh api repos/yunday-teacher/wsu-lxp-guide/pages/builds -q .[0].status
+gh api repos/yunday-teacher/wsu-lxp-guide/pages/builds -q .[0].created_at
 echo.
 
 echo ------------------------------------------------------------
-echo   status 가 built 이면 정상입니다.
+echo   Pages 상태가 built 이면 정상입니다.
 echo   building 이면 1분 뒤 다시 실행해 보세요.
 echo ------------------------------------------------------------
 echo.
